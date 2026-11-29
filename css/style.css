@@ -113,7 +113,7 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 #content ul.u { list-style-type: none; }
 
 #content h1, #content h2, #content h3, #content h4 { color: var(--heading); }
-#content h1 { margin: 0 0 .5em; font-size: 1.95rem; font-weight: 500; line-height: 1.45; }
+#content h1 { margin: 0 0 .5em; font-size: 1.95rem; font-weight: 700; line-height: 1.45; }
 #content h1:not(:first-child) { margin-top: .85em; }
 #content h2 { font-size: 1.35rem; line-height: 1.55; }
 #content h3 { font-size: 1.12rem; line-height: 1.65; }
