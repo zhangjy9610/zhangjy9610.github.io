@@ -280,7 +280,7 @@ B组：25级学号 $\geqslant$ PB25000304的同学把作业交给胡博睿助教
 \begin{cases}
 \p_t u-\lap u+f(u)=0,\quad& \text{in}\,\,\Omega_T\\
 u(0,\xx)=\varphi(\xx),\q\q&t=0,~\xx\in\Omb\\
-u(t,\xx)=g(t,\xx), \quad \quad& t\geq 0, \xx\in\p\Omega,
+u(t,\xx)=g(t,\xx), \quad \quad& t\geqslant 0, \xx\in\p\Omega,
 \end{cases}
 \end{equation*}}
 其中$\varphi, g$是给定的有界光滑函数。
@@ -291,7 +291,7 @@ u(t,\xx)=g(t,\xx), \quad \quad& t\geq 0, \xx\in\p\Omega,
 \end{problem}
 
 \begin{problem}[习题4.1.4+问题4.1.1]
-考虑一维热方程$$u_t-u_{xx}=0\text{ in }[0,+\infty)\times (0,\pi),\q\q u(t,0)=u(t,\pi)=0~(t\geq 0).$$
+考虑一维热方程$$u_t-u_{xx}=0\text{ in }[0,+\infty)\times (0,\pi),\q\q u(t,0)=u(t,\pi)=0~(t\geqslant 0).$$
 \begin{enumerate}
 \item [(1)] 证明: 对任意$a\in\mathbb{R}$, $v(t,x) = a e^{-t}\sin x$满足上述方程。
 
@@ -304,9 +304,9 @@ u(t,\xx)=g(t,\xx), \quad \quad& t\geq 0, \xx\in\p\Omega,
 \end{problem}
 
 \begin{problem}[习题4.2.3，下调和函数的弱极值原理]
-设$\Om\subset\R^d$是有界开集（未必是区域）。函数$u\in C^2(\Om)\cap C(\Omb)$是$\Om$中的\textbf{下调和函数}, 即$-\lap u\leq 0$在$\Om$内恒成立。
+设$\Om\subset\R^d$是有界开集（未必是区域）。函数$u\in C^2(\Om)\cap C(\Omb)$是$\Om$中的\textbf{下调和函数}, 即$-\lap u\leqslant 0$在$\Om$内恒成立。
 \begin{itemize}
-\item [(1)] 证明：对任意球$B(\xx,r)\Subset \Om$，成立$u(\xx)\leq \fint_{B(\xx,r)}u(\yy)\dyy.$
+\item [(1)] 证明：对任意球$B(\xx,r)\Subset \Om$，成立$u(\xx)\leqslant \fint_{B(\xx,r)}u(\yy)\dyy.$
 \item [(2)] 证明：$\max\limits_{\overline{\Omega}} u=\max\limits_{\p\Omega}u$. 
 \item [(3)] 证明：若$v\in C^3(\Om)\cap C^1(\Omb)$是$\Om$内的调和函数，则$|\nab v|$在$\p\Om$上达到最大值。
 \end{itemize}
@@ -340,10 +340,10 @@ u(t,\xx)=g(t,\xx), \quad \quad& t\geq 0, \xx\in\p\Omega,
 
 
 \begin{problem}[习题5.2.1，2020年期末]
-设$\Om\subset\R^d~(d\geq 2)$是边界光滑的有界区域，定义$D:=\sup\{|\xx-\yy|:\xx,\yy\in\Om\}$为$\Om$的直径。记$\Phi(\xx)$为Laplace方程的基本解（见讲义上的定义3.3.1）。今固定$\xx\in\Om$, 证明：
+设$\Om\subset\R^d~(d\geqslant 2)$是边界光滑的有界区域，定义$D:=\sup\{|\xx-\yy|:\xx,\yy\in\Om\}$为$\Om$的直径。记$\Phi(\xx)$为Laplace方程的基本解（见讲义上的定义3.3.1）。今固定$\xx\in\Om$, 证明：
 \begin{itemize}
 \item [(1)] 格林函数$G(\xx,\yy):=\Phi(\xx-\yy)-\psi^\xx(\yy)$是唯一的，且满足$\ipo \frac{\p G}{\p N}(\xx,\yy)\dS_\yy=-1$;
-\item [(2)] 当 $d\geq 3$ 时, 对任意$\yy\neq \xx,~\yy\in\Om$有$0<G(\xx,\yy)<\Phi(\xx-\yy)$成立;
+\item [(2)] 当 $d\geqslant 3$ 时, 对任意$\yy\neq \xx,~\yy\in\Om$有$0<G(\xx,\yy)<\Phi(\xx-\yy)$成立;
 \item [(3)] 当 $d=2$ 时, 对任意$\yy\neq \xx,~\yy\in\Om$有$0<G(\xx,\yy)<-\frac{1}{2\pi}\ln\frac{|\xx-\yy|}{D}$成立.
 \end{itemize}
 
@@ -369,7 +369,7 @@ R^{d-2}\frac{R-|\xx|}{(R+|\xx|)^{d-1}}u(\mathbf{0})\leqslant u(\xx)\leqslant R^{
 
 
 \begin{problem}[问题4.2.1(1)，选做]
-设$\lam_1>0$是$(-\lap)$算子(带Dirichlet边值)的主特征值，$w_1\in C^\infty(\Omb)$是对应$\lam_1$的特征函数。证明：任给$\vp \in C^1(\Omb)$，必存在常数$A, B$，使得$A w_1(\xx)\leqslant \vp(\xx) \leqslant B w_1(\xx)$对任意$\xx\in\Omb$成立。（提示：用Hopf引理。）
+设$\Om\subset\R^d~(d\geqslant 2)$是边界光滑的有界区域，$\lam_1>0$是$(-\lap)$算子(带Dirichlet边值)的主特征值，$w_1\in C^\infty(\Omb)$是对应$\lam_1$的特征函数。证明：任给$\vp \in C^1(\Omb)$，必存在常数$A, B$，使得$A w_1(\xx)\leqslant \vp(\xx) \leqslant B w_1(\xx)$对任意$\xx\in\Omb$成立。（提示：用Hopf引理。）
 \end{problem}
 
 \begin{problem}[2021年丘赛分析决赛题改编，选做]
